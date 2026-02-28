@@ -1,3 +1,4 @@
+
 <?php
 echo"<h2> php variables and scope</h2>";
 echo "<h3>php datatypes </h3>";

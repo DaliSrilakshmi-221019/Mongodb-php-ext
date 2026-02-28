@@ -1,0 +1,12 @@
+{
+    "name": "dali/mongodb",
+    "authors": [
+        {
+            "name": "DaliSrilakshmi-221019",
+            "email": "n221019@rguktn.ac.in"
+        }
+    ],
+    "require": {
+        "mongodb/mongodb": "^2.2"
+    }
+}
